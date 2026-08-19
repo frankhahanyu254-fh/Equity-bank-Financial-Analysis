@@ -1,0 +1,1001 @@
+customer_id,account_balance,loan_amount,interest_rate,loan_duration_months,credit_score,monthly_income,employment_status,loan_purpose,payment_history
+1,Yuan Renminbi,Dollar,6.84,243,319,Rupiah,unemployed,education,on-time
+2,Euro,Franc,17.47,149,375,Euro,self-employed,home improvement,late
+3,Zloty,Ruble,7.74,345,665,Rupiah,self-employed,debt consolidation,on-time
+4,Colon,Euro,15.11,135,404,Euro,employed,education,on-time
+5,Yen,Rupiah,4.67,117,795,Yuan Renminbi,unemployed,debt consolidation,late
+6,Yuan Renminbi,Yuan Renminbi,16.9,43,802,Yuan Renminbi,employed,debt consolidation,on-time
+7,Forint,Rupiah,3.64,14,472,Zloty,self-employed,debt consolidation,late
+8,Rupiah,Euro,4.6,146,596,Euro,self-employed,education,default
+9,Euro,Leu,5.04,100,693,Yuan Renminbi,self-employed,education,late
+10,Euro,Birr,9.18,267,385,Yuan Renminbi,employed,debt consolidation,default
+11,Zloty,Rupiah,12.83,16,780,Dollar,unemployed,education,default
+12,Ruble,Koruna,17.88,337,419,Real,employed,debt consolidation,late
+13,Peso,Baht,12.19,88,586,Yen,unemployed,home improvement,default
+14,Euro,Dollar,15.83,219,404,Hryvnia,unemployed,home improvement,late
+15,Yuan Renminbi,Afghani,7.07,197,558,Franc,employed,education,default
+16,Rupiah,Peso,11.11,237,549,Rupiah,self-employed,debt consolidation,late
+17,Euro,Real,4.75,226,335,Euro,employed,home improvement,late
+18,Yen,Franc,5.79,305,591,Rupiah,employed,debt consolidation,late
+19,Peso,Rupiah,16.72,2,460,Euro,employed,debt consolidation,default
+20,Franc,Real,6.06,230,344,Yuan Renminbi,employed,debt consolidation,on-time
+21,Koruna,Yuan Renminbi,5.79,31,612,Yuan Renminbi,unemployed,debt consolidation,default
+22,Hryvnia,Peso,16.27,63,513,Yen,employed,education,on-time
+23,Peso,Real,7.17,99,835,Shilling,self-employed,debt consolidation,default
+24,Peso,Peso,4.08,351,384,Koruna,unemployed,education,late
+25,Real,Tugrik,10.49,226,459,Rupiah,unemployed,home improvement,default
+26,Rupiah,Euro,18.55,68,707,Rupiah,self-employed,home improvement,on-time
+27,Euro,Euro,10.43,87,305,Ringgit,employed,home improvement,late
+28,Rupiah,Dollar,19.8,65,641,Dollar,self-employed,education,default
+29,Euro,Tenge,13.11,288,735,Rupiah,self-employed,education,default
+30,Ringgit,Zloty,8.31,272,818,Zloty,unemployed,debt consolidation,late
+31,Yuan Renminbi,Krona,5.11,185,674,Sol,unemployed,home improvement,default
+32,Rial,Euro,10.85,331,732,Dollar,self-employed,home improvement,default
+33,Euro,Ruble,1.61,164,463,Dollar,self-employed,home improvement,on-time
+34,Zloty,Rupee,0.42,171,530,Ruble,self-employed,home improvement,on-time
+35,Shilling,Ruble,19.04,50,781,Dollar,self-employed,education,default
+36,Baht,Dollar,1.1,318,561,Yuan Renminbi,unemployed,education,default
+37,Yuan Renminbi,Dollar,11.16,141,523,Peso,self-employed,home improvement,late
+38,Real,Lek,14.29,299,504,Yuan Renminbi,unemployed,debt consolidation,default
+39,Yuan Renminbi,Rupiah,18.65,293,326,Yuan Renminbi,employed,education,late
+40,Yuan Renminbi,Euro,18.61,210,498,Kwanza,employed,debt consolidation,late
+41,Escudo,Peso,12.17,28,739,Zloty,employed,home improvement,late
+42,Ruble,Yuan Renminbi,6.48,8,780,Peso,self-employed,home improvement,late
+43,Euro,Yuan Renminbi,19.38,140,486,Yuan Renminbi,unemployed,home improvement,default
+44,Euro,Peso,19.06,218,318,Euro,employed,education,default
+45,Ruble,Dollar,3.25,262,505,Pound,unemployed,education,late
+46,Yen,Hryvnia,16.35,194,711,Euro,self-employed,debt consolidation,on-time
+47,Hryvnia,Krone,9.84,345,556,Yuan Renminbi,employed,education,default
+48,Yuan Renminbi,Yuan Renminbi,5.53,14,577,Marka,unemployed,home improvement,on-time
+49,Real,Yuan Renminbi,11.13,58,432,Peso,unemployed,education,default
+50,Krona,Dollar,9.39,227,758,Peso,unemployed,home improvement,default
+51,Rupiah,Ruble,19.64,67,759,Yuan Renminbi,unemployed,education,on-time
+52,Yuan Renminbi,Dollar,7.78,197,756,Peso,self-employed,education,default
+53,Zloty,Rupiah,11.96,341,382,Yuan Renminbi,employed,education,late
+54,Won,Krona,13.16,101,765,Peso,employed,education,default
+55,Euro,Dollar,12.27,190,407,Baht,employed,home improvement,on-time
+56,Rupiah,Yuan Renminbi,13.75,71,567,Won,self-employed,debt consolidation,late
+57,Rupiah,Shilling,5.86,101,335,Peso,unemployed,education,on-time
+58,Rupiah,Yen,12.65,341,675,Ruble,self-employed,home improvement,late
+59,Yuan Renminbi,Peso,14.16,36,387,Zloty,self-employed,education,late
+60,Real,Euro,5.31,135,517,Ruble,unemployed,education,late
+61,Real,Rupiah,17.88,213,462,Rupiah,unemployed,debt consolidation,late
+62,Kuna,Rupiah,6.28,133,620,Yuan Renminbi,unemployed,debt consolidation,default
+63,Krone,Dollar,1.84,224,361,Yuan Renminbi,unemployed,home improvement,on-time
+64,Euro,Yuan Renminbi,18.85,54,806,Rupee,self-employed,education,on-time
+65,Euro,Yen,15.64,325,378,Euro,employed,home improvement,default
+66,Yuan Renminbi,Yuan Renminbi,14.14,98,655,Euro,employed,home improvement,late
+67,Zloty,Sol,19.41,356,689,Lek,employed,education,on-time
+68,Afghani,Yuan Renminbi,19.12,158,523,Lari,self-employed,debt consolidation,late
+69,Dinar,Dollar,19.93,44,490,Yuan Renminbi,unemployed,home improvement,on-time
+70,Yuan Renminbi,Euro,2.87,254,595,Yuan Renminbi,employed,education,late
+71,Hryvnia,Hryvnia,4.51,70,641,Euro,employed,home improvement,default
+72,Yuan Renminbi,Peso,17.3,83,755,Peso,self-employed,education,late
+73,Dong,Baht,17.2,210,696,Rupiah,unemployed,debt consolidation,default
+74,Franc,Yuan Renminbi,1.48,289,826,Yuan Renminbi,self-employed,education,default
+75,Quetzal,Real,10.52,261,792,Peso,employed,home improvement,on-time
+76,Yuan Renminbi,Yuan Renminbi,7.67,215,395,Real,unemployed,education,late
+77,Yuan Renminbi,Zloty,15.22,118,498,Dollar,self-employed,debt consolidation,late
+78,Dong,Ruble,18.6,272,597,Peso,unemployed,education,default
+79,Ruble,Koruna,4.46,249,456,Yuan Renminbi,unemployed,education,default
+80,Sol,Forint,6.31,285,458,Rand,self-employed,debt consolidation,late
+81,Sol,Rupiah,3.99,327,658,Dram,self-employed,home improvement,on-time
+82,Dollar,Euro,8.8,143,555,Yuan Renminbi,self-employed,education,default
+83,Yuan Renminbi,Yuan Renminbi,1.24,170,672,Euro,employed,education,late
+84,Ruble,Yuan Renminbi,1.78,210,411,Ruble,self-employed,debt consolidation,late
+85,Dollar,Peso,14.75,39,812,Quetzal,unemployed,home improvement,late
+86,Real,Peso,9.62,252,606,Krona,unemployed,education,default
+87,Rupiah,Naira,15.51,310,843,Rupiah,unemployed,home improvement,late
+88,Tenge,Franc,9.88,292,375,Rial,employed,home improvement,on-time
+89,Yuan Renminbi,Rupiah,16.71,355,315,Rial,self-employed,debt consolidation,late
+90,Real,Lev,19.31,262,431,Dollar,self-employed,debt consolidation,late
+91,Baht,Marka,17.43,24,784,Euro,unemployed,debt consolidation,late
+92,Koruna,Franc,9.44,83,562,Won,self-employed,education,on-time
+93,Shilling,Zloty,19.78,262,472,Rupiah,employed,education,late
+94,Shilling,Yuan Renminbi,13.13,89,787,Naira,unemployed,education,late
+95,Yuan Renminbi,Manat,18.62,304,437,Yuan Renminbi,unemployed,home improvement,default
+96,Real,Euro,1.17,296,799,Rupiah,unemployed,home improvement,late
+97,Quetzal,Yuan Renminbi,14.83,60,658,Quetzal,unemployed,debt consolidation,on-time
+98,Yuan Renminbi,Euro,15.23,241,444,Euro,unemployed,home improvement,late
+99,Hryvnia,Koruna,12.7,95,451,Real,self-employed,home improvement,default
+100,Yuan Renminbi,Dinar,10.73,82,517,Real,employed,debt consolidation,late
+101,Ruble,Peso,13.79,143,799,Zloty,self-employed,debt consolidation,late
+102,Rand,Pound,2.24,162,503,Yuan Renminbi,unemployed,debt consolidation,default
+103,Ruble,Rupiah,8.48,84,746,Dollar,employed,debt consolidation,late
+104,Peso,Dollar,4.11,99,826,Yuan Renminbi,unemployed,debt consolidation,default
+105,Ruble,Real,15.82,246,578,Dollar,unemployed,education,late
+106,Rupiah,Yuan Renminbi,18.58,310,460,Ruble,unemployed,education,on-time
+107,Krona,Yuan Renminbi,10.62,213,726,Zloty,employed,education,default
+108,Yuan Renminbi,Yen,14.82,125,396,Franc,unemployed,education,on-time
+109,Peso,Dollar,12.79,86,663,Yuan Renminbi,employed,debt consolidation,late
+110,Yuan Renminbi,Euro,13.81,311,523,Rupiah,unemployed,debt consolidation,late
+111,Real,Euro,11.71,354,752,Yuan Renminbi,employed,education,late
+112,Euro,Yuan Renminbi,9.63,152,611,Peso,self-employed,debt consolidation,default
+113,Peso,Ruble,20.0,269,362,Real,unemployed,home improvement,on-time
+114,Dollar,Shekel,18.72,216,824,Yuan Renminbi,employed,debt consolidation,on-time
+115,Peso,Real,16.38,161,771,Rupiah,unemployed,home improvement,on-time
+116,Real,Somoni,2.49,126,322,Yuan Renminbi,self-employed,debt consolidation,default
+117,Dong,Yuan Renminbi,2.22,206,326,Dollar,unemployed,debt consolidation,on-time
+118,Dong,Zloty,12.23,50,641,Rupiah,employed,home improvement,late
+119,Rand,Lempira,5.24,211,752,Euro,unemployed,debt consolidation,on-time
+120,Zloty,Euro,12.44,276,824,Yuan Renminbi,unemployed,home improvement,default
+121,Shilling,Yuan Renminbi,4.99,210,663,Dollar,self-employed,debt consolidation,late
+122,Euro,Dong,1.89,276,781,Euro,self-employed,education,on-time
+123,Boliviano,Rand,17.73,249,675,Pula,unemployed,education,on-time
+124,Ruble,Yuan Renminbi,15.65,181,816,Peso,unemployed,education,default
+125,Real,Yuan Renminbi,4.35,189,403,Rupiah,self-employed,education,on-time
+126,Yuan Renminbi,Yuan Renminbi,12.97,329,559,Euro,self-employed,debt consolidation,default
+127,Real,Yuan Renminbi,14.14,292,681,Sol,employed,debt consolidation,on-time
+128,Euro,Euro,9.68,250,349,Yen,unemployed,debt consolidation,default
+129,Peso,Rupiah,8.65,49,586,Yuan Renminbi,unemployed,home improvement,late
+130,Rupiah,Dollar,9.24,277,663,Ruble,employed,debt consolidation,late
+131,Peso,Dollar,17.5,251,663,Franc,self-employed,home improvement,default
+132,Peso,Yuan Renminbi,17.34,334,659,Yuan Renminbi,unemployed,education,late
+133,Yuan Renminbi,Dram,9.14,342,350,Rupiah,unemployed,debt consolidation,default
+134,Rupiah,Ruble,9.89,261,490,Euro,self-employed,home improvement,late
+135,Real,Rupiah,4.48,239,410,Real,unemployed,home improvement,default
+136,Cordoba,Yuan Renminbi,10.31,253,444,Yuan Renminbi,unemployed,debt consolidation,late
+137,Krona,Yuan Renminbi,16.27,82,422,Euro,employed,home improvement,late
+138,Real,Ruble,6.74,175,518,Peso,unemployed,education,on-time
+139,Yuan Renminbi,Sol,19.29,244,634,Dollar,unemployed,home improvement,late
+140,Yuan Renminbi,Gourde,17.71,15,302,Yuan Renminbi,unemployed,home improvement,late
+141,Dollar,Dinar,16.75,307,770,Koruna,employed,education,late
+142,Yuan Renminbi,Euro,0.32,179,843,Real,unemployed,home improvement,late
+143,Peso,Rial,1.48,167,571,Peso,employed,debt consolidation,on-time
+144,Rupiah,Ruble,2.35,287,600,Ruble,self-employed,home improvement,late
+145,Euro,Peso,19.66,60,665,Euro,employed,home improvement,on-time
+146,Shilling,Dollar,3.37,205,727,Yuan Renminbi,unemployed,debt consolidation,on-time
+147,Yen,Ariary,1.42,338,358,Dinar,self-employed,home improvement,late
+148,Real,Hryvnia,6.58,173,327,Real,unemployed,debt consolidation,on-time
+149,Yuan Renminbi,Ruble,5.53,146,744,Real,unemployed,education,default
+150,Taka,Dong,2.37,355,562,Yuan Renminbi,unemployed,home improvement,late
+151,Dinar,Krona,0.05,213,849,Peso,employed,debt consolidation,on-time
+152,Rupiah,Marka,13.49,44,820,Rupiah,employed,debt consolidation,default
+153,Euro,Peso,1.34,29,301,Dalasi,employed,home improvement,default
+154,Peso,Yuan Renminbi,14.3,117,577,Ruble,unemployed,home improvement,late
+155,Franc,Yuan Renminbi,7.23,285,816,Rupiah,employed,education,default
+156,Bolivar,Peso,4.78,339,705,Sol,self-employed,debt consolidation,default
+157,Yuan Renminbi,Ruble,13.92,34,781,Yuan Renminbi,unemployed,home improvement,late
+158,Hryvnia,Krone,6.69,233,433,Rupiah,unemployed,home improvement,default
+159,Quetzal,Euro,10.18,10,424,Manat,employed,education,late
+160,Yuan Renminbi,Peso,14.75,66,561,Euro,self-employed,home improvement,late
+161,Euro,Euro,14.69,225,605,Franc,self-employed,debt consolidation,late
+162,Rupiah,Euro,15.96,276,778,Forint,self-employed,debt consolidation,on-time
+163,Tugrik,Euro,10.75,21,305,Ruble,unemployed,education,on-time
+164,Zloty,Bolivar,3.98,60,584,Euro,employed,debt consolidation,default
+165,Dinar,Tenge,12.0,229,785,Yuan Renminbi,self-employed,home improvement,default
+166,Shilling,Euro,1.64,307,723,Lev,self-employed,debt consolidation,on-time
+167,Euro,Yuan Renminbi,7.38,301,415,Yuan Renminbi,employed,education,default
+168,Rupiah,Ruble,13.12,350,565,Euro,unemployed,home improvement,on-time
+169,Peso,Peso,14.27,226,717,Zloty,employed,education,on-time
+170,Peso,Dollar,6.95,207,616,Euro,employed,debt consolidation,default
+171,Rupiah,Zloty,8.35,108,306,Yuan Renminbi,unemployed,education,on-time
+172,Euro,Krona,9.21,62,566,Ruble,employed,education,default
+173,Krona,Peso,17.36,36,735,Euro,employed,education,default
+174,Rupiah,Euro,18.03,31,572,Zloty,employed,education,on-time
+175,Ruble,Euro,0.98,312,500,Leu,self-employed,home improvement,late
+176,Dong,Rupiah,12.19,60,807,Ruble,self-employed,home improvement,on-time
+177,Dollar,Yuan Renminbi,11.07,106,449,Rupiah,self-employed,debt consolidation,late
+178,Yen,Sol,7.73,273,464,Krona,employed,debt consolidation,default
+179,Ruble,Peso,4.94,200,302,Shilling,unemployed,debt consolidation,late
+180,Koruna,Hryvnia,1.09,129,510,Yuan Renminbi,employed,debt consolidation,default
+181,Euro,Peso,3.94,227,467,Koruna,employed,home improvement,late
+182,Pound,Euro,18.92,89,571,Euro,self-employed,debt consolidation,on-time
+183,Dollar,Euro,3.51,22,381,Peso,employed,debt consolidation,on-time
+184,Yuan Renminbi,Ruble,2.63,176,483,Dollar,unemployed,debt consolidation,late
+185,Pound,Yuan Renminbi,2.26,103,768,Euro,employed,home improvement,late
+186,Rupiah,Real,19.1,256,602,Baht,self-employed,home improvement,default
+187,Hryvnia,Sol,19.73,263,439,Yuan Renminbi,self-employed,debt consolidation,default
+188,Ringgit,Sol,15.63,59,362,Real,employed,education,default
+189,Yen,Rupiah,18.19,299,528,Yuan Renminbi,self-employed,education,on-time
+190,Shilling,Koruna,4.7,80,830,Euro,unemployed,home improvement,on-time
+191,Euro,Euro,13.46,331,539,Rupiah,self-employed,education,late
+192,Euro,Peso,0.17,316,372,Ruble,employed,education,late
+193,Real,Ruble,2.89,353,310,Euro,unemployed,debt consolidation,late
+194,Ruble,Rupiah,2.56,157,558,Ruble,unemployed,debt consolidation,default
+195,Dirham,Euro,3.28,138,396,Dollar,unemployed,debt consolidation,late
+196,Denar,Real,0.67,10,419,Euro,self-employed,education,late
+197,Yuan Renminbi,Dollar,14.2,85,623,Rupiah,unemployed,debt consolidation,on-time
+198,Rial,Quetzal,7.36,252,807,Yuan Renminbi,unemployed,debt consolidation,default
+199,Quetzal,Rial,12.53,359,492,Yuan Renminbi,self-employed,home improvement,late
+200,Peso,Euro,14.86,16,560,Yuan Renminbi,employed,education,late
+201,Rupiah,Peso,8.11,129,536,Euro,unemployed,education,late
+202,Euro,Zloty,7.01,290,707,Peso,self-employed,education,default
+203,Rupiah,Yuan Renminbi,18.85,348,428,Yuan Renminbi,unemployed,debt consolidation,on-time
+204,Sol,Peso,1.27,11,364,Zloty,employed,education,late
+205,Yuan Renminbi,Bolivar,3.4,347,677,Krona,self-employed,home improvement,default
+206,Zloty,Sol,7.0,201,848,Yuan Renminbi,employed,education,on-time
+207,Rupiah,Euro,3.63,70,335,Euro,self-employed,education,late
+208,Lev,Yen,18.59,230,711,Peso,employed,home improvement,default
+209,Yuan Renminbi,Dong,10.12,99,794,Yuan Renminbi,self-employed,debt consolidation,late
+210,Yuan Renminbi,Yuan Renminbi,12.16,245,761,Rupiah,unemployed,home improvement,late
+211,Dollar,Yuan Renminbi,17.6,39,461,Zloty,unemployed,home improvement,default
+212,Ruble,Koruna,2.34,240,766,Rupiah,self-employed,debt consolidation,on-time
+213,Somoni,Krone,4.31,2,760,Kwacha,employed,debt consolidation,default
+214,Dollar,Kip,6.12,257,464,Real,unemployed,home improvement,default
+215,Rupee,Rupiah,18.31,40,493,Dollar,self-employed,education,default
+216,Dollar,Taka,12.14,307,371,Yuan Renminbi,self-employed,home improvement,on-time
+217,Peso,Yuan Renminbi,14.51,229,364,Zloty,unemployed,debt consolidation,on-time
+218,Peso,Peso,3.57,103,685,Afghani,employed,home improvement,late
+219,Yuan Renminbi,Peso,18.41,127,355,Euro,unemployed,debt consolidation,on-time
+220,Rupiah,Krona,19.0,290,800,Krona,employed,education,default
+221,Yuan Renminbi,Peso,2.59,233,641,Franc,self-employed,debt consolidation,late
+222,Peso,Dinar,10.4,273,768,Euro,employed,education,late
+223,Rand,Dinar,9.13,357,301,Hryvnia,unemployed,education,late
+224,Ruble,Euro,18.23,119,831,Euro,employed,education,late
+225,Yuan Renminbi,Ruble,15.18,49,783,Ruble,employed,debt consolidation,on-time
+226,Naira,Yuan Renminbi,1.19,135,756,Real,unemployed,home improvement,on-time
+227,Euro,Real,15.88,182,300,Rupiah,unemployed,debt consolidation,default
+228,Som,Rupiah,7.17,136,359,Rupiah,self-employed,home improvement,on-time
+229,Yuan Renminbi,Zloty,3.01,23,600,Krone,unemployed,home improvement,late
+230,Euro,Peso,19.74,296,755,Lempira,self-employed,home improvement,default
+231,Peso,Yuan Renminbi,17.2,61,428,Peso,self-employed,education,on-time
+232,Euro,Real,13.44,187,424,Koruna,self-employed,home improvement,on-time
+233,Hryvnia,Dinar,2.0,232,395,Naira,self-employed,education,late
+234,Koruna,Rial,12.68,179,767,Dollar,self-employed,home improvement,default
+235,Peso,Real,0.01,309,605,Euro,unemployed,debt consolidation,on-time
+236,Yuan Renminbi,Dollar,17.69,273,692,Pound,employed,home improvement,late
+237,Ruble,Euro,16.33,130,478,Peso,employed,home improvement,late
+238,Dollar,Rupiah,2.93,243,303,Rupiah,unemployed,debt consolidation,on-time
+239,Euro,Yuan Renminbi,1.68,290,641,Yuan Renminbi,employed,education,on-time
+240,Yuan Renminbi,Som,6.43,344,631,Rupiah,unemployed,home improvement,default
+241,Yuan Renminbi,Yuan Renminbi,7.24,147,383,Peso,employed,education,default
+242,Peso,Naira,15.21,332,404,Ruble,unemployed,education,late
+243,Koruna,Rupiah,6.17,347,822,Yuan Renminbi,unemployed,education,on-time
+244,Yuan Renminbi,Peso,5.32,302,649,Tugrik,unemployed,home improvement,on-time
+245,Euro,Yuan Renminbi,1.02,79,616,Yuan Renminbi,unemployed,home improvement,on-time
+246,Peso,Real,16.64,109,591,Peso,self-employed,home improvement,on-time
+247,Yuan Renminbi,Ruble,17.3,116,400,Peso,employed,education,default
+248,Shekel,Dollar,10.75,13,648,Rupiah,self-employed,debt consolidation,on-time
+249,Yuan Renminbi,Yuan Renminbi,4.33,352,838,Peso,unemployed,home improvement,late
+250,Rupiah,Bolivar,16.58,102,406,Real,unemployed,debt consolidation,late
+251,Rupiah,Rupiah,12.3,302,573,Peso,self-employed,debt consolidation,late
+252,Yuan Renminbi,Yen,9.37,132,619,Peso,self-employed,home improvement,default
+253,Shekel,Franc,13.26,249,412,Guarani,unemployed,home improvement,default
+254,Euro,Zloty,19.76,11,696,Sol,unemployed,home improvement,on-time
+255,Pound,Yuan Renminbi,8.82,151,656,Rupee,self-employed,education,late
+256,Real,Hryvnia,16.86,134,622,Forint,unemployed,debt consolidation,on-time
+257,Euro,Krona,15.47,226,596,Real,employed,home improvement,default
+258,Rupiah,Ringgit,2.69,251,646,Yuan Renminbi,self-employed,debt consolidation,default
+259,Rupiah,Euro,7.38,302,559,Lempira,employed,debt consolidation,late
+260,Real,Rupiah,17.85,197,300,Hryvnia,self-employed,education,late
+261,Real,Rupiah,12.25,88,802,Rupee,self-employed,education,late
+262,Yuan Renminbi,Baht,12.56,23,596,Ringgit,unemployed,debt consolidation,default
+263,Peso,Euro,5.82,294,510,Yuan Renminbi,unemployed,education,on-time
+264,Euro,Somoni,8.41,94,768,Ruble,unemployed,education,on-time
+265,Peso,Euro,7.47,219,650,Tugrik,unemployed,debt consolidation,late
+266,Dollar,Zloty,19.66,118,832,Dram,employed,education,default
+267,Dollar,Won,18.17,331,528,Tugrik,self-employed,debt consolidation,on-time
+268,Manat,Yen,5.46,19,436,Real,employed,education,on-time
+269,Ruble,Yen,11.23,112,502,Yuan Renminbi,self-employed,debt consolidation,on-time
+270,Euro,Ruble,3.12,165,636,Real,unemployed,debt consolidation,on-time
+271,Rand,Peso,17.15,14,694,Yuan Renminbi,self-employed,home improvement,on-time
+272,Dollar,Taka,7.24,301,702,Yuan Renminbi,unemployed,education,on-time
+273,Real,Peso,4.3,6,744,Yuan Renminbi,self-employed,debt consolidation,late
+274,Pound,Tugrik,18.87,245,366,Yuan Renminbi,self-employed,home improvement,on-time
+275,Yuan Renminbi,Real,12.58,23,519,Rupiah,self-employed,education,late
+276,Yuan Renminbi,Dinar,9.13,56,680,Ruble,employed,home improvement,late
+277,Zloty,Euro,10.62,295,448,Yuan Renminbi,unemployed,debt consolidation,default
+278,Real,Dollar,14.64,301,357,Real,employed,debt consolidation,on-time
+279,Euro,Euro,0.31,189,743,Peso,employed,education,default
+280,Real,Lev,16.87,292,534,Bolivar,employed,education,default
+281,Euro,Ruble,1.27,76,825,Dollar,employed,debt consolidation,default
+282,Sol,Franc,3.56,224,322,Ringgit,unemployed,debt consolidation,on-time
+283,Kip,Euro,0.57,290,324,Peso,employed,education,late
+284,Shekel,Euro,14.98,300,790,Ruble,unemployed,education,on-time
+285,Somoni,Dinar,5.79,189,646,Baht,employed,education,late
+286,Zloty,Euro,19.88,56,632,Peso,self-employed,debt consolidation,on-time
+287,Ruble,Dinar,7.68,121,411,Won,employed,home improvement,default
+288,Baht,Rupiah,6.8,160,759,Euro,employed,education,late
+289,Rupiah,Peso,17.22,236,393,Hryvnia,self-employed,debt consolidation,on-time
+290,Hryvnia,Shilling,0.78,24,746,Yuan Renminbi,self-employed,education,late
+291,Dirham,Peso,7.69,130,347,Ringgit,self-employed,debt consolidation,on-time
+292,Shekel,Real,16.08,341,374,Euro,self-employed,home improvement,on-time
+293,Rupiah,Euro,5.75,44,841,Dollar,self-employed,home improvement,late
+294,Yuan Renminbi,Rupiah,13.68,250,636,Dollar,self-employed,debt consolidation,default
+295,Peso,Rupee,3.81,87,785,Euro,employed,education,late
+296,Dollar,Lempira,16.68,323,559,Rupiah,self-employed,home improvement,on-time
+297,Bolivar,Peso,16.83,140,373,Dinar,unemployed,home improvement,late
+298,Baht,Rupiah,1.13,47,681,Manat,unemployed,home improvement,on-time
+299,Dollar,Yuan Renminbi,13.79,193,387,Peso,unemployed,home improvement,late
+300,Pound,Dollar,15.36,85,382,Rupee,self-employed,debt consolidation,on-time
+301,Lempira,Ruble,13.59,275,714,Zloty,unemployed,education,on-time
+302,Real,Koruna,7.75,115,823,Lempira,unemployed,home improvement,default
+303,Zloty,Lempira,6.98,180,326,Som,unemployed,home improvement,on-time
+304,Euro,Yuan Renminbi,13.47,184,839,Rupiah,self-employed,education,default
+305,Euro,Euro,6.89,52,343,Yuan Renminbi,employed,education,late
+306,Rupiah,Euro,5.45,299,592,Real,unemployed,debt consolidation,on-time
+307,Yuan Renminbi,Euro,16.46,161,557,Peso,unemployed,home improvement,late
+308,Euro,Yen,0.78,10,811,Dirham,self-employed,debt consolidation,on-time
+309,Krona,Krona,13.6,253,784,Baht,employed,home improvement,on-time
+310,Yuan Renminbi,Yuan Renminbi,19.99,341,311,Rupiah,employed,education,default
+311,Euro,Yuan Renminbi,6.3,2,492,Pound,unemployed,home improvement,late
+312,Ruble,Hryvnia,3.47,54,489,Franc,unemployed,education,on-time
+313,Sol,Rupiah,12.71,189,539,Shilling,self-employed,home improvement,on-time
+314,Dinar,Sol,16.34,83,396,Real,unemployed,debt consolidation,on-time
+315,Rial,Forint,0.93,34,828,Franc,self-employed,education,default
+316,Forint,Dollar,0.64,309,685,Peso,employed,debt consolidation,default
+317,Dinar,Rupiah,6.42,10,325,Rupiah,self-employed,education,on-time
+318,Naira,Franc,14.28,359,369,Dong,self-employed,home improvement,on-time
+319,Dollar,Rupiah,8.73,55,567,Peso,self-employed,home improvement,late
+320,Rupiah,Tugrik,12.09,295,787,Yuan Renminbi,unemployed,education,default
+321,Hryvnia,Marka,8.03,2,778,Rupiah,unemployed,education,on-time
+322,Franc,Zloty,12.27,100,697,Nakfa,employed,home improvement,on-time
+323,Euro,Yuan Renminbi,16.85,76,552,Ruble,self-employed,debt consolidation,on-time
+324,Koruna,Euro,12.52,180,726,Yuan Renminbi,unemployed,home improvement,default
+325,Ruble,Yen,9.24,70,599,Yuan Renminbi,employed,home improvement,late
+326,Ruble,Naira,12.87,264,577,Krona,unemployed,debt consolidation,on-time
+327,Ruble,Yuan Renminbi,7.42,267,623,Peso,unemployed,debt consolidation,default
+328,Tugrik,Yuan Renminbi,11.51,128,613,Real,employed,home improvement,late
+329,Dollar,Euro,8.31,213,452,Euro,employed,home improvement,late
+330,Rupee,Yuan Renminbi,16.82,46,358,Euro,unemployed,home improvement,late
+331,Real,Yuan Renminbi,14.47,106,486,Rand,unemployed,education,default
+332,Peso,Tenge,17.07,233,424,Yuan Renminbi,unemployed,home improvement,late
+333,Dollar,Peso,4.17,203,513,Peso,unemployed,home improvement,late
+334,Peso,Ruble,19.77,30,735,Rupiah,self-employed,home improvement,late
+335,Euro,Yuan Renminbi,11.21,50,314,Sol,self-employed,home improvement,late
+336,Peso,Baht,2.22,198,792,Ruble,unemployed,home improvement,late
+337,Yuan Renminbi,Koruna,16.93,123,612,Ringgit,employed,debt consolidation,on-time
+338,Zloty,Hryvnia,17.15,191,478,Rupiah,self-employed,home improvement,default
+339,Real,Rupiah,11.89,68,676,Rupiah,employed,education,on-time
+340,Lempira,Rupiah,1.29,164,409,Yuan Renminbi,unemployed,home improvement,default
+341,Franc,Yuan Renminbi,5.3,14,761,Yuan Renminbi,unemployed,education,default
+342,Peso,Real,19.61,338,402,Ruble,self-employed,debt consolidation,late
+343,Koruna,Rand,14.69,68,781,Shekel,employed,home improvement,on-time
+344,Shilling,Real,1.31,302,588,Yuan Renminbi,self-employed,home improvement,on-time
+345,Euro,Yuan Renminbi,12.79,243,703,Peso,self-employed,education,default
+346,Peso,Rupiah,10.54,313,730,Ruble,unemployed,debt consolidation,default
+347,Rupiah,Krona,5.12,227,600,Yen,self-employed,debt consolidation,default
+348,Rupiah,Ruble,8.95,285,446,Naira,employed,education,default
+349,Yuan Renminbi,Ruble,17.4,258,664,Koruna,self-employed,debt consolidation,late
+350,Pound,Rupiah,2.52,358,415,Peso,unemployed,debt consolidation,late
+351,Euro,Yuan Renminbi,3.38,158,369,Dollar,self-employed,debt consolidation,late
+352,Euro,Yuan Renminbi,3.94,39,818,Dollar,self-employed,debt consolidation,default
+353,Yuan Renminbi,Yuan Renminbi,8.58,167,692,Yuan Renminbi,employed,debt consolidation,default
+354,Euro,Euro,16.36,33,639,Yuan Renminbi,unemployed,education,default
+355,Dollar,Kwacha,19.3,110,584,Ruble,unemployed,debt consolidation,late
+356,Euro,Krona,10.0,317,752,Real,employed,education,on-time
+357,Yuan Renminbi,Won,0.21,23,426,Real,unemployed,education,on-time
+358,Ruble,Rupiah,13.1,99,401,Peso,unemployed,home improvement,default
+359,Yuan Renminbi,Euro,18.57,17,571,Litas,unemployed,debt consolidation,default
+360,Rupiah,Rupiah,3.39,360,666,Peso,unemployed,home improvement,default
+361,Peso,Peso,17.64,41,706,Yuan Renminbi,self-employed,debt consolidation,late
+362,Rupiah,Euro,19.47,32,488,Yuan Renminbi,unemployed,education,on-time
+363,Dollar,Ruble,5.02,13,781,Marka,unemployed,debt consolidation,default
+364,Peso,Franc,5.62,214,819,Euro,employed,debt consolidation,default
+365,Yuan Renminbi,Euro,3.01,315,813,Afghani,unemployed,education,late
+366,Dong,Rupiah,14.54,321,520,Rupee,unemployed,home improvement,on-time
+367,Krona,Zloty,10.93,113,787,Hryvnia,self-employed,home improvement,on-time
+368,Ruble,Rupiah,6.85,265,581,Yuan Renminbi,unemployed,debt consolidation,on-time
+369,Lev,Euro,9.18,258,511,Euro,self-employed,education,on-time
+370,Ruble,Krona,17.51,13,338,Dollar,employed,education,default
+371,Som,Peso,1.2,327,329,Yuan Renminbi,self-employed,education,on-time
+372,Sol,Euro,7.63,310,826,Peso,self-employed,debt consolidation,late
+373,Peso,Naira,7.11,342,512,Yuan Renminbi,employed,education,on-time
+374,Rupiah,Euro,10.43,194,539,Peso,employed,home improvement,on-time
+375,Yuan Renminbi,Ruble,2.48,263,709,Euro,self-employed,debt consolidation,on-time
+376,Peso,Euro,3.16,352,502,Krone,employed,home improvement,on-time
+377,Sol,Real,14.92,24,397,Ruble,self-employed,education,late
+378,Yuan Renminbi,Lempira,1.46,327,546,Yuan Renminbi,employed,education,on-time
+379,Zloty,Ringgit,1.78,113,768,Rupiah,unemployed,home improvement,late
+380,Yuan Renminbi,Rial,13.14,300,487,Peso,self-employed,education,late
+381,Won,Euro,12.64,32,400,Colon,unemployed,home improvement,on-time
+382,Rupiah,Rupiah,4.61,278,742,Dollar,self-employed,education,default
+383,Sol,Yuan Renminbi,19.04,203,725,Euro,unemployed,debt consolidation,on-time
+384,Peso,Birr,7.72,49,713,Hryvnia,employed,education,late
+385,Ariary,Yuan Renminbi,15.63,144,667,Kwanza,unemployed,education,on-time
+386,Rial,Ruble,5.8,189,565,Birr,employed,debt consolidation,on-time
+387,Real,Yuan Renminbi,3.45,318,488,Ringgit,unemployed,home improvement,default
+388,Yuan Renminbi,Hryvnia,4.7,28,457,Dollar,self-employed,debt consolidation,late
+389,Balboa,Yuan Renminbi,5.15,131,609,Yuan Renminbi,self-employed,home improvement,default
+390,Koruna,Rupiah,18.91,187,337,Tenge,unemployed,debt consolidation,default
+391,Euro,Yuan Renminbi,2.99,305,589,Tenge,employed,debt consolidation,on-time
+392,Baht,Shilling,9.74,11,832,Rupiah,employed,debt consolidation,late
+393,Baht,Yuan Renminbi,5.36,55,829,Dollar,unemployed,debt consolidation,default
+394,Euro,Yuan Renminbi,5.85,78,736,Hryvnia,unemployed,debt consolidation,default
+395,Rupiah,Dollar,13.87,204,705,Krona,employed,debt consolidation,late
+396,Yuan Renminbi,Dram,15.24,267,407,Won,self-employed,debt consolidation,default
+397,Yuan Renminbi,Dollar,1.9,105,717,Ariary,unemployed,education,late
+398,Ruble,Ruble,17.14,2,551,Yuan Renminbi,self-employed,education,on-time
+399,Real,Zloty,0.14,320,551,Euro,unemployed,debt consolidation,default
+400,Ruble,Franc,5.41,17,700,Birr,unemployed,education,default
+401,Lempira,Ruble,10.85,101,474,Shilling,self-employed,education,default
+402,Yuan Renminbi,Rupiah,16.07,123,561,Yuan Renminbi,self-employed,education,on-time
+403,Yuan Renminbi,Euro,19.98,318,817,Tenge,unemployed,debt consolidation,default
+404,Tugrik,Ruble,7.71,242,357,Peso,self-employed,debt consolidation,on-time
+405,Euro,Ruble,17.37,91,727,Zloty,unemployed,home improvement,late
+406,Krona,Koruna,12.83,202,305,Real,self-employed,debt consolidation,default
+407,Hryvnia,Euro,13.24,164,384,Yuan Renminbi,employed,home improvement,late
+408,Peso,Krone,9.18,45,496,Yen,unemployed,home improvement,on-time
+409,Koruna,Franc,12.19,338,741,Rupiah,employed,home improvement,default
+410,Euro,Koruna,4.22,272,302,Yuan Renminbi,employed,home improvement,late
+411,Rupiah,Yuan Renminbi,17.0,333,417,Rupiah,unemployed,debt consolidation,late
+412,Yen,Yen,10.01,291,801,Shilling,unemployed,debt consolidation,on-time
+413,Kwacha,Lempira,7.12,194,416,Dollar,self-employed,home improvement,late
+414,Rupiah,Yuan Renminbi,14.41,15,592,Rupiah,self-employed,education,default
+415,Yuan Renminbi,Peso,0.6,274,508,Yuan Renminbi,unemployed,home improvement,default
+416,Cordoba,Yuan Renminbi,4.79,92,661,Koruna,employed,home improvement,on-time
+417,Zloty,Koruna,4.49,313,656,Rial,unemployed,home improvement,default
+418,Baht,Euro,8.8,303,749,Afghani,unemployed,debt consolidation,default
+419,Yuan Renminbi,Euro,19.81,191,338,Dong,employed,debt consolidation,default
+420,Yuan Renminbi,Franc,10.15,198,849,Yuan Renminbi,employed,education,on-time
+421,Sol,Naira,19.6,54,357,Yen,employed,home improvement,late
+422,Real,Yen,11.5,96,807,Rupiah,unemployed,education,on-time
+423,Sol,Lev,7.67,52,813,Dollar,employed,debt consolidation,default
+424,Dollar,Dollar,1.24,240,342,Kuna,unemployed,debt consolidation,on-time
+425,Yuan Renminbi,Real,2.33,180,805,Ruble,employed,education,on-time
+426,Euro,Yuan Renminbi,7.76,298,538,Yuan Renminbi,self-employed,debt consolidation,on-time
+427,Yuan Renminbi,Rupiah,19.23,109,849,Euro,employed,debt consolidation,late
+428,Rupiah,Yuan Renminbi,5.58,64,835,Dollar,employed,home improvement,default
+429,Peso,Dollar,12.8,102,441,Euro,unemployed,home improvement,on-time
+430,Peso,Yuan Renminbi,19.32,23,831,Peso,unemployed,home improvement,on-time
+431,Euro,Krona,15.58,321,523,Dollar,employed,home improvement,late
+432,Krona,Rand,6.77,316,409,Peso,employed,education,on-time
+433,Dollar,Peso,17.97,205,675,Pound,self-employed,education,on-time
+434,Dinar,Zloty,5.5,281,692,Yuan Renminbi,unemployed,education,on-time
+435,Rupiah,Rupiah,12.98,157,527,Dinar,self-employed,debt consolidation,on-time
+436,Rupiah,Balboa,16.93,243,308,Yuan Renminbi,self-employed,debt consolidation,on-time
+437,Euro,Yuan Renminbi,2.23,163,443,Peso,self-employed,home improvement,late
+438,Dollar,Koruna,13.01,60,531,Rial,self-employed,home improvement,default
+439,Boliviano,Peso,12.83,8,388,Rupiah,unemployed,debt consolidation,default
+440,Yuan Renminbi,Euro,8.34,348,671,Koruna,self-employed,debt consolidation,default
+441,Peso,Rupiah,13.72,83,731,Yuan Renminbi,employed,debt consolidation,default
+442,Dollar,Yuan Renminbi,3.0,225,539,Dinar,employed,debt consolidation,on-time
+443,Rupiah,Krona,0.28,55,311,Rupiah,employed,education,late
+444,Yuan Renminbi,Naira,7.7,254,362,Peso,unemployed,debt consolidation,late
+445,Zloty,Hryvnia,12.21,185,341,Rupee,employed,debt consolidation,on-time
+446,Rupee,Yuan Renminbi,15.83,39,416,Euro,self-employed,home improvement,on-time
+447,Peso,Rupiah,12.33,104,727,Euro,unemployed,debt consolidation,on-time
+448,Guilder,Yuan Renminbi,7.01,194,715,Peso,employed,education,on-time
+449,Peso,Naira,10.41,17,344,Rupiah,employed,home improvement,default
+450,Yuan Renminbi,Dollar,1.83,348,488,Zloty,self-employed,debt consolidation,default
+451,Kyat,Yuan Renminbi,14.64,259,429,Baht,employed,home improvement,on-time
+452,Birr,Peso,0.62,57,675,Shilling,unemployed,education,on-time
+453,Krona,Rupiah,1.31,33,664,Rupiah,self-employed,home improvement,default
+454,Rand,Euro,14.84,333,329,Dinar,unemployed,debt consolidation,late
+455,Yuan Renminbi,Peso,12.63,231,423,Rupiah,unemployed,education,late
+456,Yen,Yuan Renminbi,5.31,170,412,Dollar,employed,education,default
+457,Yuan Renminbi,Koruna,10.17,217,823,Yuan Renminbi,self-employed,education,default
+458,Ruble,Zloty,19.61,185,651,Peso,employed,debt consolidation,default
+459,Yuan Renminbi,Ruble,19.59,256,582,Colon,unemployed,home improvement,late
+460,Peso,Ruble,5.38,37,619,Yen,self-employed,education,default
+461,Yuan Renminbi,Peso,0.62,59,377,Colon,unemployed,debt consolidation,late
+462,Peso,Dirham,13.88,323,756,Ruble,self-employed,debt consolidation,on-time
+463,Hryvnia,Dollar,12.17,208,346,Krona,employed,debt consolidation,default
+464,Dirham,Dollar,10.22,103,654,Peso,employed,debt consolidation,default
+465,Peso,Real,2.49,206,418,Pound,unemployed,home improvement,default
+466,Taka,Yuan Renminbi,0.53,271,487,Euro,unemployed,debt consolidation,default
+467,Yuan Renminbi,Yuan Renminbi,15.95,199,758,Euro,employed,education,on-time
+468,Yuan Renminbi,Euro,16.78,208,315,Tenge,unemployed,home improvement,on-time
+469,Euro,Yuan Renminbi,9.47,56,628,Yuan Renminbi,self-employed,home improvement,late
+470,Real,Yuan Renminbi,8.62,5,662,Naira,unemployed,home improvement,late
+471,Yuan Renminbi,Dirham,15.69,20,776,Rupiah,self-employed,education,late
+472,Franc,Balboa,15.44,85,415,Rial,employed,debt consolidation,on-time
+473,Peso,Dinar,0.93,190,303,Zloty,employed,home improvement,late
+474,Won,Real,18.19,57,372,Sol,self-employed,home improvement,on-time
+475,Peso,Dollar,12.3,278,725,Rand,unemployed,debt consolidation,late
+476,Yen,Yuan Renminbi,7.09,161,744,Gourde,unemployed,debt consolidation,late
+477,Euro,Euro,1.83,322,812,Rand,unemployed,education,late
+478,Rupiah,Rupiah,6.98,224,652,Yuan Renminbi,employed,education,late
+479,Koruna,Euro,17.62,345,346,Dollar,self-employed,debt consolidation,on-time
+480,Zloty,Dinar,18.97,91,540,Peso,self-employed,debt consolidation,default
+481,Yuan Renminbi,Euro,10.42,286,694,Yuan Renminbi,unemployed,education,on-time
+482,Euro,Ruble,6.07,37,331,Rupee,self-employed,education,late
+483,Ruble,Peso,1.43,49,481,Yuan Renminbi,employed,home improvement,default
+484,Ruble,Bolivar,9.17,321,557,Rupiah,self-employed,home improvement,late
+485,Krona,Rupiah,17.85,352,356,Tenge,employed,debt consolidation,default
+486,Ruble,Euro,10.7,176,704,Yuan Renminbi,unemployed,education,on-time
+487,Real,Yuan Renminbi,19.55,109,669,Peso,employed,home improvement,on-time
+488,Rupiah,Zloty,13.46,175,722,Euro,self-employed,home improvement,on-time
+489,Dirham,Yuan Renminbi,5.83,104,490,Peso,unemployed,education,on-time
+490,Euro,Peso,15.95,33,355,Rupiah,employed,debt consolidation,late
+491,Dollar,Kyat,3.17,20,487,Peso,unemployed,education,default
+492,Zloty,Sol,12.52,71,795,Rupiah,employed,education,late
+493,Euro,Yuan Renminbi,17.11,223,411,Koruna,unemployed,home improvement,on-time
+494,Zloty,Ruble,5.73,131,843,Euro,self-employed,education,late
+495,Kip,Ruble,16.68,210,766,Ruble,unemployed,debt consolidation,on-time
+496,Yuan Renminbi,Real,9.0,52,445,Peso,self-employed,home improvement,late
+497,Forint,Krona,17.71,10,501,Peso,employed,debt consolidation,default
+498,Baht,Real,4.65,165,459,Euro,unemployed,debt consolidation,default
+499,Dollar,Yuan Renminbi,3.18,5,487,Sol,self-employed,education,late
+500,Yuan Renminbi,Yuan Renminbi,12.83,206,553,Hryvnia,unemployed,education,late
+501,Rial,Rupiah,4.79,15,833,Baht,employed,debt consolidation,on-time
+502,Franc,Yuan Renminbi,11.15,153,358,Hryvnia,unemployed,education,on-time
+503,Baht,Rupiah,17.52,188,381,Rupiah,employed,home improvement,late
+504,Dirham,Rupiah,11.14,196,701,Dinar,self-employed,education,default
+505,Zloty,Tenge,18.34,241,719,Yuan Renminbi,self-employed,education,late
+506,Yuan Renminbi,Real,13.24,317,449,Ruble,unemployed,debt consolidation,on-time
+507,Baht,Rand,17.16,267,489,Yuan Renminbi,employed,education,on-time
+508,Rupiah,Yuan Renminbi,2.75,89,675,Euro,unemployed,debt consolidation,default
+509,Peso,Euro,9.15,44,378,Euro,self-employed,home improvement,default
+510,Yuan Renminbi,Hryvnia,7.88,8,720,Taka,unemployed,education,default
+511,Yuan Renminbi,Yuan Renminbi,6.83,321,340,Euro,employed,home improvement,late
+512,Yuan Renminbi,Euro,11.0,222,820,Lek,unemployed,debt consolidation,default
+513,Real,Yen,3.05,296,459,Krona,self-employed,debt consolidation,late
+514,Gourde,Ruble,14.18,227,362,Yuan Renminbi,unemployed,education,default
+515,Rupee,Dollar,15.59,60,836,Euro,unemployed,home improvement,default
+516,Yen,Franc,0.72,98,702,Rupiah,self-employed,debt consolidation,default
+517,Dram,Ruble,17.71,241,321,Yuan Renminbi,self-employed,debt consolidation,default
+518,Rupiah,Euro,0.44,159,738,Yuan Renminbi,unemployed,education,late
+519,Sol,Rupiah,6.63,344,351,Yuan Renminbi,self-employed,home improvement,late
+520,Euro,Yuan Renminbi,6.76,274,520,Hryvnia,self-employed,debt consolidation,late
+521,Rupiah,Shekel,14.94,280,494,Ruble,unemployed,debt consolidation,default
+522,Ruble,Koruna,8.98,301,733,Yuan Renminbi,unemployed,debt consolidation,on-time
+523,Pula,Dinar,8.34,13,774,Yuan Renminbi,unemployed,debt consolidation,late
+524,Euro,Ruble,5.69,210,581,Yen,unemployed,debt consolidation,on-time
+525,Krona,Dollar,18.79,254,612,Rupiah,unemployed,debt consolidation,late
+526,Yuan Renminbi,Euro,11.66,262,811,Ruble,self-employed,home improvement,on-time
+527,Ruble,Baht,11.62,73,396,Peso,unemployed,debt consolidation,on-time
+528,Rupiah,Rupee,15.89,198,708,Naira,self-employed,education,on-time
+529,Yuan Renminbi,Yuan Renminbi,19.88,269,468,Ruble,employed,debt consolidation,default
+530,Krona,Peso,2.71,9,499,Hryvnia,employed,education,default
+531,Peso,Yuan Renminbi,0.92,66,483,Zloty,employed,home improvement,default
+532,Franc,Sol,8.52,259,494,Yuan Renminbi,self-employed,education,on-time
+533,Koruna,Peso,0.9,228,756,Forint,self-employed,education,on-time
+534,Yuan Renminbi,Yuan Renminbi,13.51,240,361,Euro,employed,debt consolidation,on-time
+535,Dinar,Rupiah,7.82,127,807,Euro,self-employed,debt consolidation,default
+536,Euro,Marka,7.47,208,494,Yuan Renminbi,self-employed,education,on-time
+537,Peso,Ruble,12.46,196,825,Peso,employed,debt consolidation,default
+538,Euro,Peso,0.05,149,602,Ruble,self-employed,debt consolidation,late
+539,Euro,Euro,11.78,90,659,Yuan Renminbi,self-employed,home improvement,on-time
+540,Yuan Renminbi,Peso,18.73,127,472,Peso,unemployed,home improvement,default
+541,Peso,Rupiah,14.36,250,449,Yuan Renminbi,employed,education,on-time
+542,Ruble,Euro,16.7,272,310,Rial,employed,home improvement,late
+543,Yuan Renminbi,Lempira,11.25,235,607,Dong,self-employed,home improvement,default
+544,Yuan Renminbi,Yen,9.67,204,415,Peso,employed,education,default
+545,Dollar,Sol,16.31,50,791,Euro,unemployed,home improvement,on-time
+546,Rupiah,Rupee,1.1,49,715,Ruble,employed,home improvement,on-time
+547,Zloty,Euro,4.66,304,314,Yuan Renminbi,unemployed,debt consolidation,on-time
+548,Rand,Euro,10.04,80,776,Yuan Renminbi,employed,home improvement,on-time
+549,Quetzal,Shekel,3.83,74,325,Rupiah,employed,debt consolidation,default
+550,Baht,Kuna,16.97,51,460,Rial,self-employed,debt consolidation,on-time
+551,Euro,Rupiah,19.25,138,522,Euro,employed,debt consolidation,late
+552,Yuan Renminbi,Ruble,12.19,177,739,Rupiah,self-employed,home improvement,on-time
+553,Naira,Bolivar,16.82,171,733,Dollar,unemployed,education,late
+554,Peso,Yuan Renminbi,11.13,355,313,Yuan Renminbi,employed,education,on-time
+555,Rial,Peso,3.49,340,807,Yuan Renminbi,self-employed,home improvement,late
+556,Dollar,Rupiah,19.59,256,777,Leone,employed,debt consolidation,default
+557,Yuan Renminbi,Kwanza,15.46,11,513,Yuan Renminbi,unemployed,education,late
+558,Dollar,Yuan Renminbi,8.64,246,583,Euro,unemployed,debt consolidation,default
+559,Yuan Renminbi,Yuan Renminbi,2.63,253,788,Dirham,unemployed,debt consolidation,late
+560,Krone,Peso,14.23,30,374,Shekel,employed,education,on-time
+561,Yuan Renminbi,Dollar,14.19,93,434,Peso,unemployed,debt consolidation,default
+562,Peso,Yuan Renminbi,6.45,330,685,Koruna,unemployed,home improvement,default
+563,Baht,Koruna,9.32,201,519,Ruble,employed,debt consolidation,late
+564,Peso,Yuan Renminbi,3.47,174,562,Baht,employed,home improvement,default
+565,Rupiah,Baht,15.11,64,483,Real,unemployed,home improvement,on-time
+566,Euro,Yuan Renminbi,16.5,342,786,Zloty,unemployed,debt consolidation,default
+567,Koruna,Dollar,17.77,126,766,Forint,unemployed,debt consolidation,default
+568,Koruna,Yen,11.56,50,676,Rupiah,unemployed,debt consolidation,default
+569,Yuan Renminbi,Franc,10.79,196,533,Sol,employed,home improvement,on-time
+570,Yuan Renminbi,Ruble,17.69,265,572,Peso,unemployed,education,default
+571,Franc,Dollar,19.71,238,692,Rupiah,unemployed,home improvement,default
+572,Yuan Renminbi,Zloty,11.07,340,469,Zloty,self-employed,home improvement,late
+573,Peso,Ruble,12.39,80,750,Yuan Renminbi,unemployed,home improvement,late
+574,Zloty,Euro,10.77,215,656,Ruble,self-employed,debt consolidation,default
+575,Rupiah,Leu,2.86,21,590,Zloty,unemployed,debt consolidation,late
+576,Euro,Rupiah,13.64,267,621,Euro,self-employed,education,on-time
+577,Peso,Yuan Renminbi,13.41,69,723,Lek,unemployed,home improvement,default
+578,Euro,Ariary,15.98,135,800,Ruble,self-employed,debt consolidation,on-time
+579,Ruble,Rupiah,1.74,86,348,Hryvnia,self-employed,debt consolidation,late
+580,Ruble,Hryvnia,10.13,138,388,Birr,employed,education,on-time
+581,Peso,Ruble,19.66,126,721,Baht,unemployed,debt consolidation,default
+582,Euro,Yuan Renminbi,17.08,283,834,Euro,self-employed,debt consolidation,on-time
+583,Peso,Hryvnia,8.28,289,378,Euro,employed,debt consolidation,late
+584,Koruna,Peso,0.14,8,762,Dollar,unemployed,debt consolidation,default
+585,Yuan Renminbi,Rupee,14.39,354,694,Euro,self-employed,home improvement,on-time
+586,Yuan Renminbi,Dollar,7.3,194,429,Dollar,self-employed,debt consolidation,on-time
+587,Rupiah,Euro,1.73,46,687,Zloty,self-employed,debt consolidation,on-time
+588,Rupiah,Euro,5.4,186,778,Euro,employed,home improvement,default
+589,Dram,Franc,11.93,30,426,Pound,employed,home improvement,late
+590,Rupiah,Dong,1.84,133,711,Yuan Renminbi,employed,home improvement,late
+591,Yuan Renminbi,Euro,3.59,60,388,Yuan Renminbi,self-employed,debt consolidation,default
+592,Yuan Renminbi,Peso,14.56,51,661,Peso,unemployed,debt consolidation,default
+593,Peso,Peso,11.72,272,757,Rupiah,self-employed,home improvement,late
+594,Som,Dollar,10.45,317,453,Yuan Renminbi,employed,debt consolidation,on-time
+595,Colon,Ruble,5.66,264,736,Riels,employed,home improvement,default
+596,Colon,Yuan Renminbi,7.61,16,488,Real,unemployed,debt consolidation,on-time
+597,Yuan Renminbi,Krona,16.8,82,384,Euro,unemployed,education,on-time
+598,Yuan Renminbi,Rupiah,12.0,83,730,Peso,self-employed,education,late
+599,Yuan Renminbi,Dollar,10.95,56,690,Shilling,unemployed,home improvement,default
+600,Dollar,Franc,11.65,260,337,Euro,employed,education,on-time
+601,Sol,Yuan Renminbi,1.06,257,497,Real,self-employed,home improvement,late
+602,Zloty,Yuan Renminbi,4.07,210,639,Peso,unemployed,education,late
+603,Dollar,Franc,8.62,359,425,Euro,self-employed,home improvement,default
+604,Rupiah,Euro,8.49,278,658,Yuan Renminbi,employed,education,on-time
+605,Baht,Dollar,14.93,299,563,Euro,employed,education,late
+606,Yuan Renminbi,Ringgit,10.43,25,412,Peso,unemployed,debt consolidation,late
+607,Zloty,Euro,5.05,170,703,Yen,unemployed,debt consolidation,on-time
+608,Yuan Renminbi,Lev,15.34,195,594,Euro,unemployed,education,on-time
+609,Krona,Euro,14.8,222,340,Sol,employed,home improvement,late
+610,Yuan Renminbi,Peso,0.7,239,377,Peso,employed,home improvement,on-time
+611,Rupiah,Peso,10.24,265,689,Ariary,employed,home improvement,late
+612,Real,Euro,17.33,165,430,Yuan Renminbi,employed,home improvement,late
+613,Euro,Rial,1.63,201,791,Afghani,self-employed,debt consolidation,on-time
+614,Peso,Lempira,2.42,94,553,Rupiah,unemployed,education,default
+615,Dollar,Ruble,12.98,230,744,Krona,unemployed,debt consolidation,default
+616,Yuan Renminbi,Real,2.4,97,358,Hryvnia,self-employed,home improvement,late
+617,Dollar,Hryvnia,3.05,136,553,Dollar,employed,home improvement,default
+618,Euro,Yuan Renminbi,3.33,71,729,Kuna,employed,education,on-time
+619,Euro,Koruna,7.2,57,694,Rupiah,self-employed,education,default
+620,Dollar,Dollar,7.33,47,844,Yuan Renminbi,employed,home improvement,on-time
+621,Hryvnia,Kyat,18.29,52,690,Ruble,unemployed,home improvement,default
+622,Kuna,Dollar,15.13,124,795,Ruble,employed,home improvement,late
+623,Euro,Ruble,0.72,2,312,Rupiah,self-employed,education,default
+624,Ruble,Zloty,12.4,320,669,Ruble,unemployed,home improvement,on-time
+625,Ruble,Peso,9.83,84,449,Peso,employed,debt consolidation,late
+626,Krone,Yuan Renminbi,2.08,79,489,Yuan Renminbi,employed,debt consolidation,on-time
+627,Yuan Renminbi,Euro,4.39,56,583,Tugrik,self-employed,education,on-time
+628,Yuan Renminbi,Dollar,8.56,143,819,Rupee,unemployed,home improvement,late
+629,Real,Euro,19.66,212,806,Dollar,unemployed,education,late
+630,Yuan Renminbi,Rand,16.25,268,822,Peso,self-employed,home improvement,default
+631,Yuan Renminbi,Quetzal,11.46,47,693,Krona,unemployed,education,on-time
+632,Guarani,Birr,13.73,14,396,Peso,unemployed,education,default
+633,Tenge,Yuan Renminbi,11.32,164,435,Franc,employed,education,default
+634,Ngultrum,Ruble,10.76,330,684,Peso,employed,debt consolidation,on-time
+635,Real,Ruble,16.61,342,785,Yuan Renminbi,employed,education,late
+636,Rupiah,Sol,0.36,242,558,Ringgit,employed,education,on-time
+637,Krona,Baht,4.37,163,718,Afghani,unemployed,home improvement,default
+638,Rupiah,Hryvnia,8.61,302,683,Hryvnia,unemployed,education,default
+639,Shilling,Rupiah,0.26,315,847,Tenge,employed,debt consolidation,late
+640,Peso,Rupiah,8.19,272,691,Euro,self-employed,education,late
+641,Rupiah,Krone,14.43,109,600,Ruble,self-employed,home improvement,on-time
+642,Yuan Renminbi,Yuan Renminbi,6.32,153,410,Kuna,employed,debt consolidation,default
+643,Yuan Renminbi,Sol,2.49,283,709,Euro,self-employed,debt consolidation,on-time
+644,Yuan Renminbi,Kwacha,13.98,169,305,Zloty,self-employed,education,late
+645,Yen,Euro,16.14,343,391,Real,self-employed,home improvement,default
+646,Peso,Yuan Renminbi,17.26,277,515,Franc,self-employed,debt consolidation,late
+647,Yuan Renminbi,Rand,3.78,78,787,Ruble,employed,home improvement,late
+648,Ruble,Tenge,4.2,196,572,Rupiah,unemployed,debt consolidation,default
+649,Afghani,Ruble,9.54,33,765,Ruble,unemployed,debt consolidation,default
+650,Rupiah,Peso,2.05,139,574,Yuan Renminbi,unemployed,debt consolidation,on-time
+651,Shilling,Yuan Renminbi,3.26,113,493,Euro,self-employed,home improvement,default
+652,Yen,Shekel,2.77,96,771,Dollar,unemployed,debt consolidation,late
+653,Peso,Peso,11.83,138,533,Dollar,employed,education,on-time
+654,Ruble,Bolivar,1.16,130,848,Peso,employed,home improvement,late
+655,Rupiah,Hryvnia,1.68,337,743,Euro,unemployed,debt consolidation,on-time
+656,Yuan Renminbi,Won,6.16,168,575,Real,self-employed,home improvement,default
+657,Rial,Rial,15.96,256,524,Rupiah,employed,debt consolidation,late
+658,Real,Dinar,1.71,282,489,Krona,self-employed,education,default
+659,Koruna,Real,6.67,219,472,Rupiah,self-employed,education,default
+660,Peso,Peso,3.06,139,346,Euro,self-employed,home improvement,default
+661,Marka,Baht,11.39,263,442,Peso,self-employed,education,late
+662,Peso,Peso,16.23,304,603,Euro,self-employed,home improvement,default
+663,Ruble,Peso,16.57,59,327,Ruble,self-employed,home improvement,late
+664,Hryvnia,Naira,3.05,17,710,Yuan Renminbi,self-employed,education,default
+665,Yen,Peso,15.81,39,810,Euro,employed,education,default
+666,Rupiah,Yuan Renminbi,5.4,222,350,Rupiah,self-employed,education,default
+667,Euro,Leu,9.95,273,586,Yuan Renminbi,self-employed,education,late
+668,Yuan Renminbi,Real,3.3,163,760,Hryvnia,self-employed,debt consolidation,late
+669,Boliviano,Dong,5.09,143,354,Yuan Renminbi,self-employed,debt consolidation,default
+670,Rupiah,Peso,11.08,247,359,Yuan Renminbi,unemployed,education,late
+671,Dollar,Peso,3.71,250,757,Zloty,employed,home improvement,default
+672,Real,Koruna,10.05,125,573,Zloty,employed,home improvement,on-time
+673,Yuan Renminbi,Manat,1.99,286,773,Rupiah,employed,home improvement,on-time
+674,Dollar,Euro,12.09,183,303,Euro,unemployed,home improvement,late
+675,Krona,Franc,18.44,307,498,Rupiah,self-employed,home improvement,default
+676,Rupiah,Peso,3.8,172,659,Yuan Renminbi,unemployed,education,on-time
+677,Peso,Real,12.94,22,358,Franc,unemployed,education,on-time
+678,Dollar,Ruble,2.52,264,542,Peso,employed,education,on-time
+679,Lev,Ruble,2.54,357,765,Dollar,unemployed,education,default
+680,Peso,Euro,14.95,101,837,Leu,self-employed,home improvement,default
+681,Yuan Renminbi,Koruna,19.58,44,660,Rupiah,unemployed,debt consolidation,default
+682,Euro,Real,1.52,46,786,Rupiah,unemployed,home improvement,on-time
+683,Peso,Hryvnia,4.84,38,801,Dollar,unemployed,debt consolidation,late
+684,Krona,Euro,18.6,54,428,Peso,unemployed,home improvement,default
+685,Dong,Baht,16.48,127,781,Euro,self-employed,home improvement,on-time
+686,Dong,Krona,4.16,181,815,Krone,unemployed,education,on-time
+687,Krona,Real,10.11,57,672,Yuan Renminbi,unemployed,debt consolidation,default
+688,Yuan Renminbi,Tugrik,15.0,174,475,Rial,employed,home improvement,late
+689,Rupiah,Rupiah,6.56,114,432,Rupiah,self-employed,debt consolidation,default
+690,Sol,Krona,19.38,290,692,Rupiah,self-employed,education,on-time
+691,Zloty,Yuan Renminbi,19.68,135,323,Franc,unemployed,education,default
+692,Franc,Yuan Renminbi,10.69,88,744,Yuan Renminbi,self-employed,education,on-time
+693,Peso,Marka,10.7,339,435,Shekel,employed,home improvement,on-time
+694,Hryvnia,Hryvnia,11.92,90,686,Ruble,self-employed,education,late
+695,Hryvnia,Yuan Renminbi,5.33,155,441,Krona,employed,home improvement,late
+696,Yuan Renminbi,Yuan Renminbi,10.53,88,705,Bolivar,self-employed,education,default
+697,Ruble,Real,1.14,235,593,Rupiah,unemployed,debt consolidation,on-time
+698,Euro,Rupiah,4.03,336,446,Won,unemployed,debt consolidation,on-time
+699,Dollar,Rupiah,13.88,274,541,Zloty,employed,debt consolidation,on-time
+700,Boliviano,Rand,14.48,305,752,Euro,unemployed,home improvement,default
+701,Peso,Franc,16.2,108,764,Ruble,unemployed,home improvement,late
+702,Krone,Rupiah,1.85,35,581,Yuan Renminbi,self-employed,debt consolidation,late
+703,Yuan Renminbi,Yuan Renminbi,16.09,236,610,Yen,self-employed,education,late
+704,Manat,Yuan Renminbi,2.78,142,728,Ruble,self-employed,education,default
+705,Yuan Renminbi,Franc,13.28,288,751,Rupiah,self-employed,education,default
+706,Zloty,Yuan Renminbi,9.22,21,826,Rupiah,unemployed,home improvement,default
+707,Ruble,Yen,13.22,197,842,Euro,self-employed,home improvement,default
+708,Rupiah,Peso,1.88,245,447,Kuna,employed,home improvement,on-time
+709,Zloty,Yuan Renminbi,0.64,216,390,Yuan Renminbi,employed,education,on-time
+710,Peso,Yuan Renminbi,13.35,21,650,Rand,employed,education,late
+711,Peso,Won,15.52,72,320,Yuan Renminbi,employed,home improvement,on-time
+712,Dollar,Euro,18.13,175,826,Dirham,employed,home improvement,late
+713,Rupiah,Zloty,0.73,349,839,Dollar,self-employed,education,on-time
+714,Bolivar,Denar,11.44,197,612,Kuna,unemployed,home improvement,late
+715,Euro,Euro,8.41,232,628,Zloty,self-employed,education,default
+716,Yuan Renminbi,Ruble,15.04,213,624,Denar,employed,debt consolidation,late
+717,Dollar,Ruble,3.02,41,757,Dollar,self-employed,home improvement,on-time
+718,Peso,Dollar,14.37,183,374,Dollar,self-employed,debt consolidation,default
+719,Dollar,Rupiah,3.77,219,720,Yuan Renminbi,unemployed,education,late
+720,Yuan Renminbi,Yuan Renminbi,18.24,10,675,Dinar,employed,education,late
+721,Real,Peso,18.35,40,776,Lempira,self-employed,home improvement,default
+722,Hryvnia,Ruble,9.62,234,537,Yuan Renminbi,self-employed,home improvement,default
+723,Rupee,Dollar,3.28,95,393,Euro,self-employed,education,late
+724,Lev,Rupiah,11.5,126,316,Euro,employed,education,late
+725,Balboa,Peso,19.0,137,535,Naira,unemployed,education,on-time
+726,Zloty,Yuan Renminbi,15.35,133,467,Rupiah,unemployed,home improvement,late
+727,Tenge,Sol,0.99,299,413,Yuan Renminbi,employed,education,default
+728,Rupiah,Peso,4.68,205,706,Yuan Renminbi,self-employed,education,on-time
+729,Yen,Euro,0.35,14,414,Peso,employed,home improvement,late
+730,Dong,Yuan Renminbi,1.24,125,405,Peso,employed,debt consolidation,late
+731,Euro,Peso,16.66,73,651,Euro,self-employed,debt consolidation,on-time
+732,Ruble,Manat,8.28,279,464,Birr,unemployed,education,on-time
+733,Rupiah,Yuan Renminbi,19.45,174,344,Hryvnia,employed,education,default
+734,Won,Ruble,19.38,38,513,Dinar,self-employed,education,default
+735,Sol,Koruna,15.66,150,732,Marka,unemployed,home improvement,on-time
+736,Peso,Lempira,4.37,111,490,Rupiah,self-employed,debt consolidation,on-time
+737,Rupiah,Sol,2.55,231,350,Euro,unemployed,debt consolidation,on-time
+738,Hryvnia,Yuan Renminbi,17.79,238,780,Euro,employed,education,late
+739,Rupiah,Yuan Renminbi,10.6,48,548,Dollar,unemployed,education,on-time
+740,Yuan Renminbi,Euro,3.01,315,838,Peso,self-employed,home improvement,on-time
+741,Zloty,Naira,5.05,216,344,Kuna,employed,education,on-time
+742,Hryvnia,Rupiah,7.35,77,638,Peso,employed,debt consolidation,on-time
+743,Ruble,Yuan Renminbi,14.67,174,343,Ruble,self-employed,home improvement,on-time
+744,Yuan Renminbi,Euro,12.42,155,618,Ruble,unemployed,home improvement,late
+745,Yuan Renminbi,Ruble,1.83,198,764,Rupiah,self-employed,home improvement,on-time
+746,Franc,Yuan Renminbi,18.51,62,466,Euro,self-employed,education,default
+747,Ruble,Ruble,7.28,48,698,Euro,self-employed,debt consolidation,default
+748,Rupiah,Euro,10.32,62,401,Peso,employed,education,late
+749,Yuan Renminbi,Yuan Renminbi,10.14,133,392,Balboa,unemployed,home improvement,on-time
+750,Yuan Renminbi,Hryvnia,11.65,308,587,Yuan Renminbi,employed,education,default
+751,Euro,Dollar,16.35,296,439,Euro,unemployed,home improvement,late
+752,Litas,Dollar,1.05,335,656,Baht,self-employed,home improvement,default
+753,Shilling,Peso,5.73,181,659,Hryvnia,employed,education,default
+754,Shilling,Franc,4.55,160,608,Krona,employed,home improvement,late
+755,Real,Euro,10.52,138,671,Yuan Renminbi,unemployed,debt consolidation,on-time
+756,Yuan Renminbi,Shilling,3.32,36,385,Yuan Renminbi,unemployed,debt consolidation,on-time
+757,Ruble,Krona,3.24,70,693,Real,unemployed,education,default
+758,Ruble,Peso,13.4,57,474,Rupiah,employed,debt consolidation,default
+759,Zloty,Dollar,6.76,307,411,Zloty,unemployed,home improvement,default
+760,Rupee,Rupiah,2.28,71,447,Yuan Renminbi,self-employed,debt consolidation,on-time
+761,Euro,Dollar,8.68,146,566,Peso,self-employed,debt consolidation,default
+762,Euro,Yuan Renminbi,4.82,82,832,Baht,unemployed,education,late
+763,Yuan Renminbi,Yuan Renminbi,8.09,330,779,Ruble,self-employed,home improvement,default
+764,Rupiah,Peso,5.79,90,438,Euro,employed,debt consolidation,on-time
+765,Dram,Peso,9.44,239,782,Euro,unemployed,education,default
+766,Yuan Renminbi,Yuan Renminbi,8.6,162,551,Franc,unemployed,education,late
+767,Baht,Yen,3.7,280,455,Rupiah,unemployed,home improvement,late
+768,Rupiah,Euro,16.76,106,537,Dinar,unemployed,education,late
+769,Yuan Renminbi,Euro,14.2,62,658,Hryvnia,self-employed,debt consolidation,late
+770,Ruble,Rand,2.96,83,522,Dinar,self-employed,debt consolidation,on-time
+771,Real,Yuan Renminbi,7.58,153,675,Ruble,employed,home improvement,on-time
+772,Rupiah,Rupiah,1.42,20,530,Dollar,employed,debt consolidation,on-time
+773,Yuan Renminbi,Peso,0.66,117,544,Forint,employed,debt consolidation,late
+774,Rial,Real,14.57,325,692,Yuan Renminbi,unemployed,education,late
+775,Ruble,Euro,1.14,287,843,Peso,employed,education,on-time
+776,Rupee,Baht,5.95,178,443,Yuan Renminbi,unemployed,debt consolidation,on-time
+777,Leu,Euro,9.41,154,823,Yuan Renminbi,employed,education,late
+778,Euro,Yuan Renminbi,7.74,199,726,Rupiah,unemployed,education,late
+779,Euro,Yuan Renminbi,16.91,180,583,Euro,unemployed,education,late
+780,Rupiah,Euro,10.35,331,663,Peso,employed,debt consolidation,late
+781,Peso,Quetzal,5.84,326,453,Rupiah,employed,education,late
+782,Baht,Boliviano,17.84,278,713,Peso,employed,debt consolidation,default
+783,Peso,Franc,7.27,313,726,Euro,self-employed,education,default
+784,Rupiah,Peso,9.21,302,312,Lek,self-employed,home improvement,default
+785,Som,Real,17.56,262,812,Krona,self-employed,home improvement,on-time
+786,Rupiah,Peso,3.16,132,306,Rial,unemployed,education,on-time
+787,Rupee,Yuan Renminbi,19.86,126,343,Yuan Renminbi,employed,debt consolidation,late
+788,Krona,Baht,15.45,15,674,Yuan Renminbi,unemployed,education,on-time
+789,Ruble,Euro,11.54,319,766,Euro,unemployed,home improvement,on-time
+790,Yuan Renminbi,Peso,11.54,241,645,Euro,employed,debt consolidation,late
+791,Peso,Yuan Renminbi,6.23,157,728,Yen,unemployed,home improvement,on-time
+792,Rupiah,Rupiah,2.88,46,705,Naira,unemployed,education,late
+793,Yuan Renminbi,Litas,14.69,185,499,Euro,self-employed,home improvement,default
+794,Kina,Yuan Renminbi,0.24,191,635,Yuan Renminbi,self-employed,education,on-time
+795,Dollar,Euro,16.23,252,700,Koruna,unemployed,education,default
+796,Yuan Renminbi,Yuan Renminbi,11.97,161,627,Ruble,employed,home improvement,late
+797,Franc,Denar,0.61,297,704,Real,self-employed,debt consolidation,late
+798,Ruble,Krona,1.43,121,301,Peso,employed,debt consolidation,on-time
+799,Dollar,Peso,5.26,168,674,Euro,unemployed,home improvement,on-time
+800,Peso,Rand,3.2,329,835,Rupiah,self-employed,home improvement,default
+801,Ruble,Lempira,2.38,268,841,Peso,self-employed,debt consolidation,on-time
+802,Euro,Ruble,19.6,3,319,Ruble,employed,debt consolidation,default
+803,Rupiah,Rupee,5.17,192,676,Rupiah,self-employed,education,default
+804,Rupiah,Yen,1.78,40,556,Zloty,unemployed,home improvement,late
+805,Yuan Renminbi,Yuan Renminbi,7.81,147,565,Shilling,unemployed,home improvement,on-time
+806,Ruble,Kuna,11.89,273,657,Ruble,employed,home improvement,default
+807,Koruna,Dirham,4.56,105,715,Rupiah,employed,education,late
+808,Pound,Krona,4.38,283,578,Rupiah,self-employed,debt consolidation,late
+809,Yuan Renminbi,Yuan Renminbi,13.46,158,724,Yuan Renminbi,self-employed,education,on-time
+810,Loti,Euro,15.06,278,802,Ruble,unemployed,debt consolidation,default
+811,Real,Rupiah,18.36,173,616,Dong,unemployed,debt consolidation,late
+812,Rupiah,Rupiah,5.52,355,831,Peso,unemployed,home improvement,default
+813,Yuan Renminbi,Yuan Renminbi,3.17,122,474,Dram,self-employed,home improvement,default
+814,Peso,Euro,15.87,301,537,Sol,self-employed,home improvement,on-time
+815,Real,Yuan Renminbi,7.97,256,788,Peso,employed,debt consolidation,default
+816,Yuan Renminbi,Rupee,13.21,118,796,Rupiah,unemployed,home improvement,default
+817,Ruble,Franc,9.29,171,443,Peso,employed,home improvement,on-time
+818,Peso,Ruble,8.76,225,384,Yuan Renminbi,employed,debt consolidation,late
+819,Yuan Renminbi,Euro,11.51,279,646,Peso,employed,home improvement,default
+820,Pound,Naira,9.38,296,841,Rupiah,employed,education,on-time
+821,Rupiah,Yen,5.58,344,319,Afghani,unemployed,education,default
+822,Won,Yen,9.29,308,812,Rupiah,unemployed,debt consolidation,on-time
+823,Rupiah,Peso,9.23,9,585,Peso,employed,education,default
+824,Yuan Renminbi,Euro,10.8,110,410,Dollar,self-employed,home improvement,default
+825,Yuan Renminbi,Euro,11.05,332,654,Rupiah,self-employed,home improvement,on-time
+826,Dinar,Euro,14.95,291,546,Rupiah,unemployed,debt consolidation,late
+827,Rupiah,Yuan Renminbi,11.04,338,304,Dollar,self-employed,debt consolidation,default
+828,Ruble,Yuan Renminbi,14.94,140,431,Real,self-employed,home improvement,late
+829,Rupiah,Euro,19.78,232,423,Zloty,self-employed,home improvement,late
+830,Ruble,Dinar,16.41,346,617,Rupiah,employed,home improvement,late
+831,Koruna,Yuan Renminbi,12.91,157,326,Manat,employed,debt consolidation,default
+832,Ruble,Euro,10.08,92,627,Rupiah,employed,home improvement,on-time
+833,Dollar,Ruble,1.24,154,820,Yuan Renminbi,self-employed,education,default
+834,Rupiah,Baht,7.5,292,809,Bolivar,self-employed,home improvement,default
+835,Shilling,Yuan Renminbi,7.82,281,782,Dollar,unemployed,debt consolidation,default
+836,Koruna,Cordoba,5.86,104,592,Real,self-employed,debt consolidation,default
+837,Yuan Renminbi,Euro,8.15,181,451,Dollar,self-employed,home improvement,late
+838,Won,Rial,13.07,302,662,Krona,employed,debt consolidation,late
+839,Real,Ruble,8.94,22,839,Yuan Renminbi,self-employed,debt consolidation,default
+840,Euro,Birr,19.01,161,342,Yuan Renminbi,employed,debt consolidation,default
+841,Rupiah,Shekel,19.68,206,413,Zloty,self-employed,education,on-time
+842,Sol,Rupiah,10.97,141,582,Real,self-employed,education,default
+843,Dollar,Ruble,17.42,188,720,Yuan Renminbi,unemployed,education,late
+844,Shilling,Yuan Renminbi,6.92,330,327,Somoni,employed,education,default
+845,Ruble,Franc,4.98,327,574,Yuan Renminbi,employed,debt consolidation,on-time
+846,Rupee,Peso,17.88,105,348,Zloty,unemployed,home improvement,on-time
+847,Rial,Rupiah,19.63,139,335,Peso,self-employed,debt consolidation,on-time
+848,Dollar,Peso,19.04,121,706,Euro,self-employed,education,default
+849,Dollar,Peso,1.39,82,745,Rupiah,self-employed,debt consolidation,on-time
+850,Ruble,Euro,18.68,239,415,Real,employed,education,on-time
+851,Euro,Rupiah,2.21,151,359,Zloty,self-employed,home improvement,default
+852,Yuan Renminbi,Zloty,5.92,111,458,Ruble,unemployed,debt consolidation,default
+853,Real,Yuan Renminbi,19.16,283,814,Shilling,unemployed,home improvement,default
+854,Marka,Koruna,3.51,19,651,Zloty,self-employed,debt consolidation,default
+855,Ariary,Rand,13.98,171,525,Quetzal,employed,education,late
+856,Yuan Renminbi,Euro,2.25,345,333,Dinar,unemployed,education,on-time
+857,Dollar,Guarani,10.75,256,499,Tenge,employed,debt consolidation,default
+858,Ruble,Sol,17.4,127,809,Euro,self-employed,home improvement,default
+859,Yuan Renminbi,Euro,16.75,204,837,Yuan Renminbi,self-employed,home improvement,on-time
+860,Baht,Rupiah,19.36,324,773,Yuan Renminbi,self-employed,education,default
+861,Yuan Renminbi,Real,18.35,266,646,Dollar,self-employed,debt consolidation,on-time
+862,Euro,Rupiah,0.12,69,617,Yuan Renminbi,self-employed,debt consolidation,on-time
+863,Peso,Zloty,8.12,299,556,Yuan Renminbi,unemployed,debt consolidation,on-time
+864,Yuan Renminbi,Rupiah,8.37,26,690,Yuan Renminbi,self-employed,debt consolidation,late
+865,Lek,Yuan Renminbi,19.23,312,371,Rupiah,self-employed,debt consolidation,default
+866,Yuan Renminbi,Peso,19.58,222,720,Peso,self-employed,education,on-time
+867,Euro,Euro,19.4,1,750,Yuan Renminbi,self-employed,home improvement,on-time
+868,Dollar,Tenge,19.09,347,523,Kwacha,self-employed,education,on-time
+869,Zloty,Peso,1.51,179,799,Real,self-employed,home improvement,late
+870,Yuan Renminbi,Rupiah,5.69,158,308,Marka,unemployed,education,late
+871,Zloty,Yuan Renminbi,0.44,322,529,Rupiah,employed,education,default
+872,Yuan Renminbi,Rupiah,0.71,15,626,Yuan Renminbi,employed,debt consolidation,on-time
+873,Dinar,Rupiah,7.46,79,390,Ruble,unemployed,education,default
+874,Yuan Renminbi,Rupiah,2.55,167,368,Shilling,unemployed,education,on-time
+875,Peso,Sol,7.19,338,498,Yuan Renminbi,unemployed,education,late
+876,Quetzal,Euro,6.46,129,472,Euro,self-employed,debt consolidation,default
+877,Euro,Rand,6.88,317,823,Lek,employed,debt consolidation,default
+878,Ruble,Yuan Renminbi,14.18,189,738,Peso,employed,debt consolidation,default
+879,Peso,Rupiah,11.43,134,446,Rupee,unemployed,debt consolidation,default
+880,Ruble,Krone,7.07,260,836,Kuna,unemployed,education,on-time
+881,Rupiah,Euro,14.66,252,420,Yuan Renminbi,employed,home improvement,on-time
+882,Rupiah,Sol,16.93,159,669,Boliviano,unemployed,debt consolidation,late
+883,Peso,Euro,17.05,189,669,Real,employed,debt consolidation,default
+884,Euro,Dollar,8.03,345,792,Hryvnia,employed,education,on-time
+885,Dollar,Real,14.54,243,826,Real,employed,debt consolidation,on-time
+886,Rupiah,Zloty,13.76,330,668,Euro,unemployed,home improvement,default
+887,Ruble,Yuan Renminbi,10.19,135,642,Zloty,employed,debt consolidation,default
+888,Rupiah,Yuan Renminbi,3.96,222,546,Euro,employed,education,on-time
+889,Euro,Yuan Renminbi,0.09,131,504,Zloty,unemployed,home improvement,late
+890,Sol,Peso,12.43,59,482,Peso,employed,education,default
+891,Rupiah,Dollar,16.77,244,660,Zloty,unemployed,debt consolidation,on-time
+892,Peso,Euro,11.31,337,729,Rupiah,self-employed,education,default
+893,Peso,Krona,1.0,42,636,Real,self-employed,education,late
+894,Rupiah,Yuan Renminbi,11.49,352,549,Zloty,employed,debt consolidation,default
+895,Peso,Rupiah,6.06,244,513,Rand,self-employed,home improvement,late
+896,Rupiah,Ruble,7.8,64,466,Yuan Renminbi,self-employed,education,late
+897,Lari,Yuan Renminbi,6.04,356,638,Ruble,unemployed,education,late
+898,Yuan Renminbi,Yuan Renminbi,3.14,350,411,Hryvnia,self-employed,debt consolidation,on-time
+899,Yuan Renminbi,Peso,16.43,40,626,Krone,unemployed,education,on-time
+900,Ruble,Yuan Renminbi,19.62,242,525,Dinar,self-employed,home improvement,on-time
+901,Peso,Som,1.49,180,470,Krona,self-employed,education,default
+902,Rupiah,Franc,4.65,8,521,Yuan Renminbi,self-employed,debt consolidation,late
+903,Peso,Rupee,11.24,115,679,Euro,self-employed,debt consolidation,default
+904,Peso,Rupiah,7.89,6,686,Zloty,self-employed,debt consolidation,late
+905,Ruble,Yuan Renminbi,13.69,107,343,Euro,employed,home improvement,default
+906,Ruble,Euro,8.67,354,515,Shekel,employed,home improvement,on-time
+907,Euro,Yuan Renminbi,11.75,278,367,Euro,unemployed,debt consolidation,default
+908,Baht,Euro,8.85,243,376,Dinar,unemployed,debt consolidation,default
+909,Rupiah,Dinar,16.79,149,636,Shekel,self-employed,education,on-time
+910,Rand,Kuna,4.24,264,713,Ringgit,unemployed,education,late
+911,Ngultrum,Rupiah,8.92,72,362,Yuan Renminbi,self-employed,debt consolidation,late
+912,Euro,Lempira,17.17,26,375,Rupiah,unemployed,debt consolidation,on-time
+913,Hryvnia,Yuan Renminbi,8.8,18,723,Krone,unemployed,home improvement,on-time
+914,Krona,Tugrik,2.64,270,368,Yen,self-employed,debt consolidation,late
+915,Denar,Yuan Renminbi,0.22,218,464,Peso,employed,debt consolidation,on-time
+916,Peso,Euro,8.49,118,763,Peso,self-employed,home improvement,default
+917,Krona,Peso,7.38,29,627,Rupiah,self-employed,debt consolidation,on-time
+918,Guarani,Ringgit,9.29,195,703,Dollar,employed,home improvement,default
+919,Quetzal,Rupiah,2.29,136,339,Euro,self-employed,education,on-time
+920,Euro,Yuan Renminbi,4.45,263,822,Ruble,employed,debt consolidation,on-time
+921,Euro,Yuan Renminbi,0.85,42,735,Peso,self-employed,debt consolidation,on-time
+922,Dong,Peso,3.0,99,723,Yuan Renminbi,employed,home improvement,on-time
+923,Euro,Yuan Renminbi,10.63,1,750,Rupee,self-employed,education,late
+924,Lempira,Yen,9.38,307,756,Yuan Renminbi,unemployed,education,default
+925,Yuan Renminbi,Yuan Renminbi,2.51,270,714,Yuan Renminbi,self-employed,home improvement,on-time
+926,Dinar,Rupiah,19.57,358,524,Kuna,unemployed,home improvement,on-time
+927,Krona,Rupiah,4.19,261,672,Peso,self-employed,home improvement,late
+928,Krona,Real,19.72,330,427,Birr,unemployed,home improvement,on-time
+929,Real,Dollar,0.41,243,787,Yuan Renminbi,unemployed,debt consolidation,on-time
+930,Krone,Yuan Renminbi,14.06,86,576,Peso,unemployed,education,late
+931,Peso,Yuan Renminbi,18.1,73,691,Rupee,unemployed,education,on-time
+932,Rand,Tala,5.43,85,312,Euro,self-employed,education,on-time
+933,Euro,Rupiah,19.27,222,671,Afghani,employed,home improvement,late
+934,Zloty,Rupee,14.39,178,393,Pula,self-employed,education,on-time
+935,Krona,Yuan Renminbi,15.39,9,676,Yuan Renminbi,employed,home improvement,on-time
+936,Euro,Zloty,5.62,265,608,Ringgit,unemployed,debt consolidation,on-time
+937,Peso,Euro,10.4,151,376,Ruble,unemployed,education,late
+938,Euro,Yuan Renminbi,11.86,122,719,Yuan Renminbi,employed,education,default
+939,Peso,Yuan Renminbi,0.14,284,383,Rupiah,self-employed,home improvement,late
+940,Zloty,Yuan Renminbi,9.86,60,524,Hryvnia,self-employed,debt consolidation,on-time
+941,Ruble,Euro,14.01,95,595,Krona,employed,education,on-time
+942,Rufiyaa,Euro,14.05,297,525,Rupiah,unemployed,home improvement,late
+943,Marka,Real,11.33,110,654,Zloty,unemployed,education,default
+944,Dollar,Rupiah,4.58,155,309,Yuan Renminbi,unemployed,debt consolidation,on-time
+945,Yuan Renminbi,Peso,18.17,231,320,Peso,unemployed,education,default
+946,Dollar,Zloty,17.68,303,605,Euro,unemployed,home improvement,default
+947,Yuan Renminbi,Yuan Renminbi,16.81,152,475,Euro,unemployed,debt consolidation,on-time
+948,Yuan Renminbi,Peso,0.86,76,564,Dollar,unemployed,education,default
+949,Real,Rial,11.4,30,594,Lilangeni,employed,debt consolidation,on-time
+950,Euro,Yen,9.61,333,677,Rupiah,unemployed,education,on-time
+951,Marka,Hryvnia,11.63,42,826,Sol,self-employed,education,late
+952,Ruble,Ruble,13.84,103,703,Yuan Renminbi,employed,education,late
+953,Sol,Zloty,9.51,27,354,Franc,unemployed,home improvement,late
+954,Peso,Krona,10.94,262,475,Ruble,self-employed,home improvement,late
+955,Baht,Krona,16.04,169,606,Yuan Renminbi,self-employed,education,on-time
+956,Krona,Yuan Renminbi,2.93,241,816,Yuan Renminbi,self-employed,home improvement,default
+957,Franc,Ruble,2.95,70,716,Real,unemployed,education,on-time
+958,Yen,Yen,10.8,131,796,Euro,unemployed,education,default
+959,Pound,Dollar,15.18,160,737,Kwacha,employed,education,late
+960,Euro,Rupiah,14.42,99,302,Euro,employed,education,on-time
+961,Peso,Cedi,14.37,142,426,Franc,self-employed,education,on-time
+962,Koruna,Quetzal,19.49,309,460,Pound,unemployed,home improvement,late
+963,Euro,Yuan Renminbi,2.65,25,540,Rupiah,unemployed,education,default
+964,Krone,Dollar,15.11,304,409,Rupiah,self-employed,education,late
+965,Rupiah,Peso,0.89,92,734,Lari,unemployed,home improvement,late
+966,Euro,Peso,2.28,184,416,Rupiah,self-employed,debt consolidation,on-time
+967,Bolivar,Rupiah,17.04,212,615,Peso,unemployed,home improvement,default
+968,Rupiah,Euro,14.36,131,527,Sol,self-employed,home improvement,on-time
+969,Rupiah,Yen,3.99,72,417,Koruna,employed,home improvement,on-time
+970,Won,Dollar,13.3,339,423,Euro,self-employed,debt consolidation,late
+971,Marka,Rupee,5.89,208,706,Ruble,self-employed,home improvement,late
+972,Euro,Peso,12.94,183,676,Ruble,self-employed,home improvement,late
+973,Ruble,Peso,19.71,124,327,Rand,employed,debt consolidation,default
+974,Real,Rupiah,9.96,178,777,Sol,employed,debt consolidation,default
+975,Rupiah,Euro,12.79,34,638,Euro,employed,debt consolidation,on-time
+976,Zloty,Koruna,5.72,344,822,Peso,self-employed,debt consolidation,default
+977,Real,Dollar,4.81,359,408,Peso,employed,home improvement,on-time
+978,Yuan Renminbi,Yuan Renminbi,9.84,217,817,Peso,employed,home improvement,late
+979,Yen,Baht,11.39,168,445,Dollar,self-employed,debt consolidation,on-time
+980,Euro,Quetzal,6.97,280,542,Ruble,employed,home improvement,default
+981,Yuan Renminbi,Peso,16.61,36,815,Peso,self-employed,home improvement,on-time
+982,Yuan Renminbi,Zloty,11.28,4,578,Rupiah,self-employed,education,default
+983,Tugrik,Kuna,7.3,127,549,Zloty,self-employed,debt consolidation,default
+984,Ruble,Krone,5.61,306,846,Peso,employed,education,on-time
+985,Pula,Yuan Renminbi,9.67,137,484,Shekel,self-employed,debt consolidation,on-time
+986,Shilling,Yuan Renminbi,11.09,61,387,Euro,unemployed,home improvement,default
+987,Rupee,Rupiah,5.54,344,652,Hryvnia,employed,debt consolidation,late
+988,Yuan Renminbi,Yuan Renminbi,15.96,106,415,Yuan Renminbi,unemployed,home improvement,late
+989,Colon,Yuan Renminbi,7.17,47,361,Koruna,unemployed,debt consolidation,default
+990,Peso,Peso,16.8,246,562,Dong,employed,home improvement,default
+991,Real,Peso,16.83,33,461,Yuan Renminbi,self-employed,debt consolidation,default
+992,Yuan Renminbi,Rupiah,12.83,165,420,Peso,self-employed,home improvement,late
+993,Peso,Ruble,4.97,71,739,Sol,self-employed,education,late
+994,Ruble,Krona,9.94,307,575,Yuan Renminbi,employed,education,on-time
+995,Rupiah,Dong,1.67,199,389,Yuan Renminbi,self-employed,education,default
+996,Peso,Ruble,6.58,346,629,Rupee,employed,debt consolidation,default
+997,Rupiah,Peso,19.51,6,485,Real,unemployed,home improvement,default
+998,Euro,Peso,11.14,62,333,Dollar,employed,education,default
+999,Ruble,Yuan Renminbi,3.8,298,841,Euro,unemployed,debt consolidation,default
+1000,Peso,Yuan Renminbi,19.02,276,747,Krona,employed,education,on-time
